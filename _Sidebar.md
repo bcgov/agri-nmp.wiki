@@ -1,6 +1,4 @@
-**Wiki**
-
-* [Home](https://github.com/bcgov/agri-nmp/wiki)
+[Home](https://github.com/bcgov/agri-nmp/wiki)
 
 **Getting Started**
 
